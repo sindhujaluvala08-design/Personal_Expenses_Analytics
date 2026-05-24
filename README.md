@@ -77,7 +77,7 @@ personal-expenses-analytics/
 ## Internship Details
 
 - Full Name: Sindhuja Aluvala
-- Intern ID: YOUR_INTERN_ID
+- Intern ID: CITS1355
 - Duration: 4 Weeks
 
 
